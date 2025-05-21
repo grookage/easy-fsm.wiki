@@ -1,3 +1,5 @@
+# Chapter 2 : State
+
 Welcome back to the `easy-fsm` tutorial! In the [previous chapter](01_event_.md), we learned about **Events** – the "happenings" that can trigger changes in our system. Now, let's explore what actually *changes* when an event occurs: the **State**.
 
 ### What is a State?
